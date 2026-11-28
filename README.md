@@ -29,7 +29,7 @@ research_interests:
   - "Optical & thermal remote sensing (Landsat, Sentinel-2, LST/UHI, NDVI/NDBI)"
   - "SAR / InSAR"
   - "GeoAI and spatial statistics"
-goal: "Graduate studies in remote sensing / GeoAI"
+goal: "GeoAI Architect & Remote Sensing Researcher"
 ```
 
 ---
