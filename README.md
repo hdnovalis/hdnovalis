@@ -70,5 +70,5 @@ _More projects coming as I finish them._
 <p>
   <img src="https://img.shields.io/badge/Vietnamese-Native-DA251D?style=for-the-badge" />
   <img src="https://img.shields.io/badge/English-Learning-00247D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Chinese-Learning-DE2910?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chinese-Learning-00247D?style=for-the-badge" />
 </p>
