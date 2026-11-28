@@ -30,6 +30,10 @@ research_interests:
   - "Optical & thermal remote sensing (Landsat, Sentinel-2, LST/UHI, NDVI/NDBI)"
   - "SAR / InSAR"
   - "GeoAI and spatial statistics"
+languages:
+  - "Vietnamese (Native)"
+  - "English (Learning)"
+  - "Chinese (Learning)"
 goal: "GeoAI Architect & Remote Sensing Researcher"
 ```
 
@@ -59,4 +63,12 @@ _More projects coming as I finish them._
   <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PostGIS%20%2F%20SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+</p>
+
+### 🌐 Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Vietnamese-Native-DA251D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/English-Learning-00247D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Chinese-Learning-DE2910?style=for-the-badge" />
 </p>
