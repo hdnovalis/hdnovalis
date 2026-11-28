@@ -22,7 +22,7 @@
 ### 🛰️ About
 
 ```yaml
-name: "Hoang Van Nguyen Duong"
+name: "Duong"
 handle: "@hdnovalis"
 affiliation: "VNU University of Science (HUS), Hanoi"
 major: "Geospatial Information Science (GIS & Remote Sensing)"
