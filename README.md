@@ -12,6 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Hanoi,_Vietnam-10b981?style=flat-square" alt="Location" />
   <a href="https://github.com/hdnovalis"><img src="https://img.shields.io/badge/GitHub-@hdnovalis-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:contact.hdnovalis@gmail.com"><img src="https://img.shields.io/badge/Gmail-contact.hdnovalis%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 </div>
@@ -21,7 +22,7 @@
 ### 🛰️ About
 
 ```yaml
-name: "Duong"
+name: "Hoang Van Nguyen Duong"
 handle: "@hdnovalis"
 affiliation: "VNU University of Science (HUS), Hanoi"
 major: "Geospatial Information Science (GIS & Remote Sensing)"
@@ -45,17 +46,14 @@ goal: "GeoAI Architect & Remote Sensing Researcher"
 
 _More projects coming as I finish them._
 
-### 🛠️ Tech
+### 🛠️ Tech (Learning)
 
-**Using**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-</p>
-
-**Learning**
-<p>
+  <img src="https://img.shields.io/badge/ESA%20SNAP-003399?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ENVI-007ACC?style=for-the-badge" />
   <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Rasterio%20%2F%20GDAL-2E7D32?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge" />
