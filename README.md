@@ -7,7 +7,7 @@
 
 <p align="center">
   <b>Undergraduate Researcher in Geospatial Information Science</b> at <b>HUS, VNU (Hanoi)</b><br>
-  <i>Exploring the Earth from orbit through thermal infrared, optical & radar imagery.</i>
+  <i>"Mind and Hand"</i>
 </p>
 
 <!-- Huy hiệu Liên hệ & Tọa độ Hà Nội -->
